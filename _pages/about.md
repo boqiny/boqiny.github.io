@@ -146,7 +146,7 @@ These days I spend my time on three things:
 
 - **Agent evaluation and benchmarks** - benchmarks for **long-horizon** LLM agents: [AMA-Bench](https://github.com/AMA-Bench/AMA-Bench){:.hl} (ICML ’26), [Agents' Last Exam](https://arxiv.org/abs/2606.05405){:.hl} (NeurIPS ’26), [SkillsBench](https://arxiv.org/abs/2602.12670){:.hl} (NeurIPS ’26), [Harbor](https://github.com/harbor-framework/harbor){:.hl} adapters (NeurIPS ’26), [Terminal-Bench](https://www.tbench.ai/), and [QF-Bench](https://qfbench.com/).
 - **Model training and alignment** - post-training LLMs and VLMs: training data curation, supervised fine-tuning, LoRA, and RL alignment in PyTorch and DeepSpeed.
-- **ML systems and inference** - serving models under production load with SGLang, vLLM, speculative decoding, quantization, Kubernetes, and AWS. I contributed to [GuideLLM](https://github.com/vllm-project/guidellm) (vLLM).
+- **ML systems and inference** - serving models under production load with SGLang, vLLM, speculative decoding, quantization, Kubernetes, and AWS. I contributed to [GuideLLM](https://github.com/vllm-project/guidellm) (vLLM) and [LMCache](https://github.com/LMCache/LMCache).
 
 **Incoming Research Intern @ [DatologyAI](https://www.datologyai.com/){:.hl}.**
 
